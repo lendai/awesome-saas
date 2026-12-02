@@ -93,6 +93,7 @@ Might be slightly biased towards Swedish tools :)
 
 - [Figma](https://www.figma.com/) - the design tool for all digital products
 - [uizard](https://uizard.io/) - Turn product ideas into concepts instantly with GenAI
+- [Kite](https://kite.new) - Design canvas your team and AI agents share; agents draw editable layers over MCP, frames copy out as HTML/React/Tailwind
 
 ## Marketing
 
