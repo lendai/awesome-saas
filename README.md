@@ -83,6 +83,7 @@ Might be slightly biased towards Swedish tools :)
 - [QA.tech](https://qa.tech) - AI agent based testing of SaaS products 🇸🇪
 - [hyperwriteai](https://www.hyperwriteai.com/) - Uses browser in real-time and does the job for you
 - [GPTEngineer](https://gptengineer.app/) - Chat to an agent and generate complete web apps 🇸🇪
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and operational workflows with human approval gates.
 
 ## Ask Anything
 
