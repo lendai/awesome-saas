@@ -60,6 +60,7 @@ Might be slightly biased towards Swedish tools :)
 - [Google Cloud AI startup program](https://cloud.google.com/startup/ai?hl=en) - Great startup discounts
 - [Microsoft for Startups](https://www.microsoft.com/en-us/startups) - Offers onboarding and coaching. Best of the big ones.
 - [AWS Activate](https://aws.amazon.com/startups/credits) - Amazons startup program
+- [Feedvote for Startups](https://feedvote.app/startups) - 50% off for early-stage startups (plus free tier) on customer feedback boards, public roadmaps, and changelogs.
 
 ## LLM tooling
 
