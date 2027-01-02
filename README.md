@@ -58,6 +58,7 @@ Might be slightly biased towards Swedish tools :)
 ## Startup Programs
 
 - [Google Cloud AI startup program](https://cloud.google.com/startup/ai?hl=en) - Great startup discounts
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Directory of 90+ white-label SaaS platforms with wholesale pricing, agency leak audits, and free vendor claims
 - [Microsoft for Startups](https://www.microsoft.com/en-us/startups) - Offers onboarding and coaching. Best of the big ones.
 - [AWS Activate](https://aws.amazon.com/startups/credits) - Amazons startup program
 
